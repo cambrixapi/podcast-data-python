@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cambrixapi-podcast-data"
+version = "1.0.0"
+description = "Official PodcastDataAPI client for Python: podcast and episode metadata, transcripts and search."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "CambrixAPI", email = "contact@cambrixapi.com" }]
+dependencies = []
+keywords = ["podcast", "podcasts", "api", "rss", "transcripts", "podcastdataapi"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Operating System :: OS Independent",
+  "Topic :: Software Development :: Libraries",
+  "Typing :: Typed",
+  "Intended Audience :: Developers",
+]
+
+[project.urls]
+Homepage = "https://podcastdataapi.com"
+Documentation = "https://podcastdataapi.com/documentation"
+Repository = "https://github.com/cambrixapi/podcast-data-python"
+Issues = "https://github.com/cambrixapi/podcast-data-python/issues"
+Changelog = "https://github.com/cambrixapi/podcast-data-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cambrixapi_podcast_data"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/README.md", "/LICENSE", "/CHANGELOG.md"]
